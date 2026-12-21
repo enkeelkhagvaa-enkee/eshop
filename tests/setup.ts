@@ -1,0 +1,20 @@
+// Dummy configuration for unit tests: Verify.MN runs in mock mode, nothing here reaches a real service.
+Object.assign(process.env, {
+  NEXT_PUBLIC_APP_URL: "http://localhost:3000",
+  DATABASE_URL: process.env.TEST_DATABASE_URL ?? "postgresql://test:test@localhost:5432/test",
+  NEON_AUTH_BASE_URL: "http://localhost:3000/auth",
+  NEON_AUTH_COOKIE_SECRET: "x".repeat(32),
+  NEXT_PUBLIC_IMAGEKIT_URL_ENDPOINT: "https://ik.imagekit.io/test",
+  NEXT_PUBLIC_IMAGEKIT_PUBLIC_KEY: "test",
+  IMAGEKIT_PRIVATE_KEY: "test",
+  VERIFY_MN_MODE: "mock",
+  VERIFY_MN_CALLBACK_SECRET: "current-secret-0123456789",
+  VERIFY_MN_CALLBACK_SECRET_PREVIOUS: "previous-secret-0123456789",
+  CRON_SECRET: "c".repeat(32),
+  OPENAI_API_KEY: "test",
+  NEXT_PUBLIC_FINGERPRINT_PUBLIC_API_KEY: "test",
+  FINGERPRINT_SECRET_API_KEY: "test",
+  RESEND_API_KEY: "re_test",
+  EMAIL_FROM: "Maison <orders@example.com>",
+  ADMIN_ALERT_EMAIL: "admin@example.com",
+});
